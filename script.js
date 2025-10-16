@@ -13,7 +13,7 @@
 // ('#sobre p').style.color="blue";
 
 constcor = document.querySelector
-('#sobre p');
+('#sobre');
 
 if (cor){
     cor.style.color = "blue"
