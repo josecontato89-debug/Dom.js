@@ -9,5 +9,12 @@
 // getElementById('titulo').innerText
 // = "Lista de Tarefas"
 
-const cor = document.querySelector
-('#sobre p').style.color="blue";
+// const cor = document.querySelector
+// ('#sobre p').style.color="blue";
+
+constcor = document.querySelector
+('#sobre p');
+
+if (cor){
+    cor.style.color = "blue"
+}
