@@ -5,6 +5,9 @@
 //     titulo.textContent = 'lista de tarefas';
 // }
 
-const titulo = document
-getElementById('titulo').innerText
-= "Lista de Tarefas"
+// const titulo = document
+// getElementById('titulo').innerText
+// = "Lista de Tarefas"
+
+const cor = document.querySelector
+('#sobre p').style.color="blue";
